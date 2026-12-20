@@ -15,6 +15,7 @@ class Car:
         #Instance Variables. 
         self.company = "Volkswagen"
         self.model = "Virtus"
+        #the varible inside __init__ will override the same variable present in the class scope. 
     
     def print_details(self):
         print(f"company: {self.company}, model: {self.model }, mileage: {self.mileage}")
