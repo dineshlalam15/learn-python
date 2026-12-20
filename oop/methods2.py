@@ -1,49 +1,5 @@
-"""
-3 types of methods: 
-1. Class Method 
-2. Static Method
-3. Instance Method
-
-In variables, class variables and static variables are same, here the story is different. 
-"""
-
+from datetime import datetime
 from typing import Any
-from datetime import datetime, timezone
-import math
-
-class Student: 
-    
-    school = "Etasi Timpany"
-    
-    def __init__(self, sub1, sub2, sub3):
-        self.sub1 = sub1
-        self.sub2 = sub2
-        self.sub3 = sub3
-    
-    def average(self): 
-        return (self.sub1 + self.sub2 + self.sub3)/3
-    
-    def roundoff_average(self):
-        avg = (self.sub1 + self.sub2 + self.sub3) / 3
-        decimal_part = avg - int(avg)
-        if decimal_part > 0.5:
-            return math.ceil(avg)   
-        else:
-            return math.floor(avg)
-    
-    def info(cls):
-        return cls.school
-    
-# rahul = Student(92,95,99)
-# krithika = Student(99,70,94)
-# print("Average of Rahul:",rahul.average())
-# print("Average of krithika:", krithika.average())
-
-# print(f"Round off averages - Rahul: {rahul.roundoff_average()}, Krithika: {krithika.roundoff_average()}")
-
-# print(rahul.info())
-
-
 """
 @classmethod - polymorphic behaviour 
 @staticmethod 
